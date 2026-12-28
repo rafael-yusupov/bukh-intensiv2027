@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Вы зарегистрированы на интенсив</title>
+<meta name="theme-color" content="#123F6F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23123F6F'/%3E%3Cpath d='M5 27V20h7v7zM13 27V13h7v14zM21 27V5h6v22z' fill='%23FECE15'/%3E%3C/svg%3E">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+fbq("init","1342481211025891");
+fbq("track","PageView");
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1342481211025891&amp;ev=PageView&amp;noscript=1"></noscript>
+<!-- /Meta Pixel -->
+
+<style>
+@font-face{font-family:"PT Serif";font-weight:700;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/pt-serif@5.3.1/files/pt-serif-cyrillic-700-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"PT Serif";font-weight:700;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/pt-serif@5.3.1/files/pt-serif-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Inter";font-weight:100 900;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.3.2/files/inter-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Inter";font-weight:100 900;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.3.2/files/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+
+:root{--navy:#123F6F;--yellow:#FECE15;--pale:#DBE9F5;--serif:"PT Serif",Georgia,serif;--sans:"Inter",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--navy);color:var(--pale);font:400 18px/1.55 var(--sans);-webkit-text-size-adjust:100%}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:760px;margin:0 auto;padding:48px clamp(20px,5vw,40px)}
+h1{font:700 clamp(26px,9.2vw,68px)/1.06 var(--serif);letter-spacing:-.015em;color:var(--yellow);text-wrap:balance}
+.when{margin:26px 0;padding:18px 0;border-block:1px solid #4F7194}
+.when b{display:block;font:700 clamp(26px,4vw,36px)/1.25 var(--serif);color:#fff}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:62px;margin-top:26px;padding:14px 32px;border-radius:8px;background:var(--yellow);color:var(--navy);font-weight:700;line-height:1.2;text-decoration:none;align-self:flex-start}
+.btn:hover{background:#FFDC52}
+.btn svg{flex:none}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.demo{background:#FFF3C2;color:var(--navy);border-radius:8px;padding:12px 14px;font-size:15px;margin-bottom:28px}
+footer{padding:22px 20px;text-align:center;font-size:15px}
+footer a{color:inherit;display:inline-block;padding:4px 0}
+@media (max-width:600px){.btn{align-self:stretch;padding-inline:14px}}
+</style>
+</head>
+<body>
+<main>
+  <p class="demo" id="demo" hidden>Тестовый режим: эта заявка никуда не отправлена. Добавьте ENDPOINT в настройках в начале index.html.</p>
+  <h1>Спасибо! Вы зарегистрированы</h1>
+  <div class="when"><b>2 февраля, 20:00</b>по Ташкенту, онлайн, бесплатно</div>
+  <p>Остался один шаг: вступите в Telegram-группу интенсива. Там будет ссылка на эфир и напоминание.</p>
+  <!-- ТЕСТОВАЯ ССЫЛКА: замените https://t.me/telegram на ссылку своей группы -->
+  <a class="btn" href="https://t.me/telegram" target="_blank" rel="noopener">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 3.5 2.5 11l6.5 2.5M21.5 3.5 18 20l-9-6.5M21.5 3.5 9 13.5V20l3.4-4"/></svg>
+    Вступить в Telegram&#8209;группу
+  </a>
+</main>
+<footer>Вопросы: <a href="tel:+998778445070">+998 77 844 50 70</a></footer>
+<script>
+// Lead уходит один раз после принятой заявки. Обновление страницы и прямой заход его не создают.
+try{
+  var lead=sessionStorage.getItem("lead");
+  sessionStorage.removeItem("lead");
+  if(lead==="new"&&window.fbq) fbq("track","Lead");
+  if(lead==="demo") document.getElementById("demo").hidden=false;
+}catch(e){}
+</script>
+</body>
+</html>
